@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# Raw match files are large; keep them out of git
+data/raw/
+data/processed/*
+!data/processed/team_squads.parquet
+!data/processed/player_match_stats.parquet
+.ipynb_checkpoints/

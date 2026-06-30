@@ -1,0 +1,19 @@
+# --- Core (used from Milestone 0 onward) ---
+pandas>=2.0
+numpy>=1.24
+pyyaml>=6.0
+pyarrow>=14.0        # fast parquet I/O for processed datasets
+tqdm>=4.66           # progress bars during ETL
+
+# --- Modelling (Milestone 2+) ---
+scikit-learn>=1.3
+
+
+# --- Optimizer (Milestone 3) ---
+pulp>=2.7            # linear-programming Best-XI selection
+
+# --- App (Milestone 5) ---
+streamlit>=1.30
+
+# --- Dev ---
+pytest>=7.4

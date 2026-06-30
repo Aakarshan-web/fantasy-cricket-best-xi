@@ -1,0 +1,9 @@
+{
+  "n_train": 480,
+  "n_test": 120,
+  "model_mae": 7.17,
+  "model_rmse": 8.79,
+  "model_rank_corr": 0.959,
+  "baseline_mae_global_mean": 24.34,
+  "baseline_mae_prior_avg": 11.33
+}
